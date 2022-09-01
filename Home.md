@@ -1,11 +1,11 @@
 
 ***
 # Welcome to the ICT2201-P1-4 wiki!
-### Introduction of group project:  
+### Introduction of group project  
 To help improve work-life balance by making it the environment to a more conducive and attractive place.  
 This project will help visualise the company's peak hours and ensure that everyone are given an equal amount of work.  
 By allowing employees to give their availabilities ahead of time, it helps ease the with the workload planning from the employers.  
-### How we intend to address:
+### How we intend to address
 To create a web based application to help with the company in allocating their work schedule weekly  
 Remind Employee's that deadline is approaching  
 
