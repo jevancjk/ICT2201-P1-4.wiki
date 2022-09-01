@@ -2,7 +2,7 @@
 # Introduction of group project:
 # How we intend to address:
 
-* **Team Member(Roles)**
+### **Team Member(Roles)**
 * CHEW WEI JIE
 * JEVAN CHOW JUN KIAT
 * JOASH LEE WEN JIE
