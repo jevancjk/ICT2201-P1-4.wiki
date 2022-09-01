@@ -14,4 +14,4 @@ Remind Employee's that deadline is approaching
 * JEVAN CHOW JUN KIAT (Team leader)
 * JOASH LEE WEN JIE (Full stack developer)
 * YAP JIA HAO (Full stack developer)
-* (*other roles will be split equally(tentative))
+-(*other roles will be split equally(tentative))
