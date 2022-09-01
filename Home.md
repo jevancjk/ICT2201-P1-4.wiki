@@ -7,6 +7,8 @@ This project will help visualise the company's peak hours and ensure that everyo
 By allowing employees to give their availabilities ahead of time, it helps ease the with the workload planning from the employers.  
 ### How we intend to address:
 To create a web based application to help with the company in allocating their work schedule weekly
+Remind Employee's that deadline is approaching  
+
 ### **Team Member(Roles)**
 * CHEW WEI JIE
 * JEVAN CHOW JUN KIAT
