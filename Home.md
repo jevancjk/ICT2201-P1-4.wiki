@@ -11,7 +11,7 @@ Remind Employee's that deadline is approaching
 
 ### **Team Member(Roles)**
 * CHEW WEI JIE (QA engineer)
-* JEVAN CHOW JUN KIAT (Team leader)
-* JOASH LEE WEN JIE (Full stack developer)
+* JEVAN CHOW JUN KIAT (Full stack developer)
+* JOASH LEE WEN JIE (Team leader)
 * YAP JIA HAO (Full stack developer)
 * _*other roles will be split equally(tentative)_
