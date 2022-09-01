@@ -10,7 +10,8 @@ To create a web based application to help with the company in allocating their w
 Remind Employee's that deadline is approaching  
 
 ### **Team Member(Roles)**
-* CHEW WEI JIE
-* JEVAN CHOW JUN KIAT
-* JOASH LEE WEN JIE
-* YAP JIA HAO
+* CHEW WEI JIE (QA engineer)
+* JEVAN CHOW JUN KIAT (Team leader)
+* JOASH LEE WEN JIE (Full stack developer)
+* YAP JIA HAO (Full stack developer)
+* (*other roles will be split equally(tentative))
